@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" id="page">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sana Cafe - Damascus</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav>
+    <span class="logo">☕ Sana Cafe</span>
+    <button id="lang-toggle" onclick="toggleLang()">العربية</button>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <h1 data-en="Coffee from the heart of Damascus" data-ar="قهوة من قلب دمشق">Coffee from the heart of Damascus</h1>
+    <p data-en="Fresh roasted beans, homemade sweets, and a quiet corner for work."
+       data-ar="بن محمص طازج، حلويات بيتية، وركن هادئ للشغل.">Fresh roasted beans, homemade sweets, and a quiet corner for work.</p>
+    <a class="btn" href="#menu" data-en="See the menu" data-ar="شوف المنيو">See the menu</a>
+  </section>
+
+  <section id="menu" class="menu">
+    <h2 data-en="Menu" data-ar="المنيو">Menu</h2>
+    <div class="grid" id="menu-grid"></div>
+  </section>
+
+  <section class="contact">
+    <h2 data-en="Find us" data-ar="لاقينا">Find us</h2>
+    <p data-en="Bab Touma Street, Damascus. Open daily 8:00 - 23:00."
+       data-ar="شارع باب توما، دمشق. مفتوحين كل يوم من 8 الصبح لـ 11 بالليل.">Bab Touma Street, Damascus. Open daily 8:00 - 23:00.</p>
+  </section>
+</main>
+
+<footer>
+  <p data-en="Built with HTML, CSS and JavaScript." data-ar="مبني بـ HTML و CSS و JavaScript.">Built with HTML, CSS and JavaScript.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
