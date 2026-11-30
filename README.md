@@ -2,9 +2,10 @@ PORTFOLIO SAMPLES - Osama Omari
 ================================
 These are demonstration pieces built as portfolio samples.
 
-website/    Bilingual (English/Arabic) landing page for a cafe,
+docs/       Bilingual (English/Arabic) landing page for a cafe,
             built with HTML, CSS and vanilla JavaScript.
-            Open website/index.html in a browser to try it.
+            Open docs/index.html in a browser to try it.
+            Live version: https://osamaomari300-dev.github.io/portfolio-samples/
             Includes a language toggle with full RTL support.
 
 python/     sales_report.py - a command-line tool that reads a
